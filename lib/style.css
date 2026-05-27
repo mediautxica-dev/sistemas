@@ -1,0 +1,519 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Infant:ital,wght@0,300;0,450;0,600;0,700;1,300&family=Inter:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --conventinho-primary: #900000;
+    --conventinho-primary-dark: #660000;
+    --conventinho-accent: #f4f4f4;
+}
+
+/* Sobrescrevendo o padrão do AdminLTE para as cores da instituição */
+
+/* Botão Primário */
+.btn-primary {
+    background-color: var(--conventinho-primary) !important;
+    border-color: var(--conventinho-primary) !important;
+    box-shadow: none;
+}
+
+.btn-primary:hover, .btn-primary:focus, .btn-primary:active {
+    background-color: var(--conventinho-primary-dark) !important;
+    border-color: var(--conventinho-primary-dark) !important;
+}
+
+/* Card Outline (a linha superior do card) */
+.card-primary.card-outline {
+    border-top: 3px solid var(--conventinho-primary) !important;
+}
+
+/* Títulos de seção que usamos no formulário */
+.text-primary {
+    color: var(--conventinho-primary) !important;
+}
+
+/* Ajuste no foco dos inputs para não ficar azul */
+.form-control:focus {
+    border-color: var(--conventinho-primary);
+    box-shadow: 0 0 0 0.2rem rgba(144, 0, 0, 0.25);
+}
+
+/* Customização da Sidebar (se você quiser que o item ativo seja vermelho) */
+.sidebar-light-custom .nav-sidebar > .nav-item > .nav-link.active {
+    background-color: var(--conventinho-primary);
+    color: #fff;
+}
+
+/* Estilo para a linha divisória (HR) */
+hr {
+    border-top: 1px solid rgba(144, 0, 0, 0.2);
+}
+
+.tabelaInteligente td {
+  vertical-align: middle;
+  text-wrap-mode: nowrap;
+}
+.tabelaInteligente th {
+  vertical-align: middle;
+  text-wrap-mode: nowrap;
+}
+div.dataTables_wrapper div.dataTables_info {
+  float: left;
+}
+div.dataTables_wrapper div.dataTables_paginate {
+  float: right;
+}
+.bgGreen {
+  background-color: #90b790;
+}
+.btnAjaxOkIn, .btnAjaxOkOut {
+  width: 100%;
+}
+
+/* Define uma cor personalizada para a sidebar */
+.sidebar-light-custom {
+  background-color: #ffffff;
+}
+
+.sidebar-light-custom .nav-sidebar > .nav-item > .nav-link.active {
+  background-color: var(--conventinho-primary);
+  color: #fff;
+}
+
+.sidebar-light-custom .nav-sidebar > .nav-item > .nav-link:hover {
+  background-color: var(--conventinho-primary);
+  color: #fff;
+}
+
+.nav-sidebar .nav-treeview>.nav-item>.nav-link>.nav-icon {
+  font-size: 10px;
+}
+
+.hierarquia {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+    justify-content: space-around;
+    margin: 20px 0;
+}
+.hierarquia div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    align-content: center;
+}
+
+.btn-primary {
+  color: #fff;
+  background-color: var(--conventinho-primary);
+  border-color: var(--conventinho-primary);
+  box-shadow: none;
+}
+
+.btn-primary:hover {
+  color: #fff;
+  background-color: var(--conventinho-primary);
+  border-color: var(--conventinho-primary);
+}
+
+.card-danger.card-outline {
+  border-top: 3px solid var(--conventinho-primary);
+}
+
+a {
+  color: #a17b09;
+  text-decoration: none;
+  background-color: transparent;
+}
+a:hover {
+  color: #b7911e;
+  text-decoration: none;
+}
+
+div.dataTables_wrapper div.dataTables_filter {
+    float: right;
+}
+
+/* Container das listas */
+.connectedSortable {
+  min-height: 200px;
+  border: 1px solid #d2d6de;
+  background: #f9f9f9;
+  padding: 10px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+}
+
+/* Itens da lista */
+.connectedSortable li {
+  list-style: none;
+  margin: 5px 0;
+  padding: 10px 15px;
+  background: #ffffff;
+  border: 1px solid #d2d6de;
+  border-radius: 3px;
+  cursor: move;
+}
+
+/* Hover nos itens */
+.connectedSortable li:hover {
+  background: #f4f4f4;
+  border-color: #3c8dbc;
+}
+
+/* Item sendo arrastado */
+.connectedSortable .ui-sortable-helper {
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  background: #e6f2fa;
+  border-color: #3c8dbc;
+}
+
+/* Placeholder (onde o item vai cair) */
+.connectedSortable .ui-sortable-placeholder {
+  border: 2px dashed #3c8dbc;
+  background: #f0f8ff;
+  visibility: visible !important;
+  min-height: 40px;
+}
+
+.ms-container .ms-optgroup-label {
+  color: var(--conventinho-primary);
+}
+
+div.dataTables_wrapper {
+  margin: 0px 0 20px 0;
+  border-radius: 10px;
+  box-shadow: 1px 1px 3px 0px #cdcdcd;
+  padding: 10px;
+}
+div.dataTables_wrapper div.dataTables_paginate {
+  margin-top: 20px;
+}
+
+/* ==========================================================================
+   MODERNIZAÇÃO DA INTERFACE - SISTEMA CONVENTINHO (INSPIRAÇÃO UI/UX)
+   ========================================================================== */
+
+/* Importação de Fontes Premium (Movido para o topo do arquivo) */
+
+:root {
+    --conventinho-primary: #8A0000;
+    --conventinho-primary-dark: #5C0000;
+    --conventinho-accent: #C5A059;
+    --conventinho-bg-light: #F8F9FA;
+    --font-primary: 'Inter', sans-serif;
+    --font-title: 'Cormorant Infant', serif;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+    --shadow-soft: 0 10px 30px -10px rgba(138, 0, 0, 0.06), 0 1px 3px rgba(0, 0, 0, 0.02);
+    --shadow-premium: 0 15px 35px -5px rgba(0, 0, 0, 0.05), 0 5px 15px -5px rgba(0, 0, 0, 0.03);
+}
+
+/* Tipografia Geral */
+body {
+    font-family: var(--font-primary) !important;
+    background-color: var(--conventinho-bg-light);
+}
+
+h1, h2, h3, h4, .brand-text, .login-box-msg {
+    font-family: var(--font-title);
+    font-weight: 600;
+}
+
+/* Customização dos Cards (Efeito Glassmorphism & Shadow) */
+.card {
+    border-radius: var(--radius-lg) !important;
+    border: 1px solid rgba(138, 0, 0, 0.06) !important;
+    box-shadow: var(--shadow-premium) !important;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 40px -10px rgba(138, 0, 0, 0.08), 0 5px 15px -5px rgba(0, 0, 0, 0.04) !important;
+}
+
+.card-header {
+    background-color: transparent !important;
+    border-bottom: 1px solid rgba(138, 0, 0, 0.08) !important;
+    padding: 16px 20px !important;
+}
+
+/* Modificar linhas coloridas superiores dos cards */
+.card-primary.card-outline {
+    border-top: 4px solid var(--conventinho-primary) !important;
+}
+.card-danger.card-outline {
+    border-top: 4px solid var(--conventinho-primary) !important;
+}
+
+/* Tabelas Modernas */
+.table {
+    border-collapse: separate !important;
+    border-spacing: 0 6px !important;
+}
+
+.table thead th {
+    border-bottom: 2px solid rgba(138, 0, 0, 0.1) !important;
+    font-weight: 600;
+    color: #4A5568;
+    text-transform: uppercase;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    padding: 12px 16px !important;
+}
+
+.table tbody tr {
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+    border-radius: var(--radius-md);
+    transition: all 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #FFFDF9 !important;
+    transform: scale(1.005);
+    box-shadow: 0 4px 10px rgba(138, 0, 0, 0.04);
+}
+
+.table td {
+    padding: 14px 16px !important;
+    border-top: 1px solid #F0F0F0 !important;
+    border-bottom: 1px solid #F0F0F0 !important;
+}
+
+/* Customização dos Inputs */
+.form-control {
+    border-radius: var(--radius-md) !important;
+    border: 1px solid #E2E8F0 !important;
+    padding: 10px 14px !important;
+    height: auto !important;
+    font-size: 13px !important;
+    transition: all 0.2s ease-in-out !important;
+}
+
+.form-control:focus {
+    border-color: var(--conventinho-primary) !important;
+    box-shadow: 0 0 0 3px rgba(138, 0, 0, 0.15) !important;
+}
+
+/* Botões Modernizados (Hover-Lift & Shadow) */
+.btn {
+    border-radius: var(--radius-md) !important;
+    font-weight: 500;
+    padding: 8px 18px !important;
+    font-size: 13px !important;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+}
+
+.btn:hover {
+    transform: translateY(-1.5px);
+    box-shadow: 0 6px 12px rgba(138, 0, 0, 0.15) !important;
+}
+
+.btn-primary {
+    background-color: var(--conventinho-primary) !important;
+    border-color: var(--conventinho-primary) !important;
+}
+
+.btn-primary:hover, .btn-primary:focus {
+    background-color: var(--conventinho-primary-dark) !important;
+    border-color: var(--conventinho-primary-dark) !important;
+}
+
+/* Customização do Menu Lateral */
+.sidebar-light-custom {
+    background-color: #ffffff !important;
+    border-right: 1px solid #ECECEC !important;
+}
+
+.nav-sidebar .nav-item .nav-link {
+    border-radius: var(--radius-md) !important;
+    margin: 3px 10px !important;
+    padding: 10px 14px !important;
+    font-weight: 500;
+    font-size: 13.5px;
+    transition: all 0.2s ease;
+}
+
+.sidebar-light-custom .nav-sidebar > .nav-item > .nav-link.active {
+    background-color: var(--conventinho-primary) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(138, 0, 0, 0.25) !important;
+}
+
+.sidebar-light-custom .nav-sidebar > .nav-item > .nav-link:hover:not(.active) {
+    background-color: #FFF5F5 !important;
+    color: var(--conventinho-primary) !important;
+}
+
+/* Barra de Rolagem Moderna */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #D2D6DE;
+    border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #A0A5B0;
+}
+
+/* ==========================================================================
+   MELHORIAS EXTRAS E TELA DE LOGIN PREMIUM
+   ========================================================================== */
+
+/* Navbar e Cabeçalho Modernos (Glassmorphism) */
+.main-header {
+    background: rgba(255, 255, 255, 0.85) !important;
+    backdrop-filter: blur(12px) !important;
+    border-bottom: 1px solid rgba(138, 0, 0, 0.06) !important;
+    box-shadow: 0 4px 20px -12px rgba(0, 0, 0, 0.05) !important;
+}
+
+.content-wrapper {
+    background-color: var(--conventinho-bg-light) !important;
+}
+
+/* Efeitos de Animação de Flutuação */
+@keyframes float-slow {
+    0%, 100% { transform: translateY(0px) scale(1); }
+    50% { transform: translateY(-20px) scale(1.05); }
+}
+
+@keyframes float-reverse {
+    0%, 100% { transform: translateY(0px) scale(1); }
+    50% { transform: translateY(20px) scale(0.95); }
+}
+
+/* Personalização da Tela de Login */
+.login-page {
+    background: linear-gradient(135deg, #0A131C 0%, #1A0000 50%, #0A131C 100%) !important;
+    color: #f1f5f9 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.login-page::before {
+    content: '';
+    position: absolute;
+    top: -10%;
+    right: -5%;
+    width: 30rem;
+    height: 30rem;
+    border-radius: 50%;
+    background: rgba(138, 0, 0, 0.15);
+    filter: blur(100px);
+    z-index: 0;
+    pointer-events: none;
+    animation: float-slow 12s ease-in-out infinite;
+}
+
+.login-page::after {
+    content: '';
+    position: absolute;
+    bottom: -10%;
+    left: -5%;
+    width: 25rem;
+    height: 25rem;
+    border-radius: 50%;
+    background: rgba(197, 160, 89, 0.1);
+    filter: blur(100px);
+    z-index: 0;
+    pointer-events: none;
+    animation: float-reverse 15s ease-in-out infinite;
+}
+
+.login-box {
+    position: relative;
+    z-index: 1;
+    width: 400px !important;
+}
+
+.login-page .card {
+    background: rgba(19, 34, 48, 0.75) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    backdrop-filter: blur(20px) !important;
+    border-radius: var(--radius-lg) !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3) !important;
+}
+
+.login-page .card-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+    padding: 24px 20px !important;
+}
+
+.login-page .card-body {
+    color: #cbd5e1 !important;
+    padding: 30px !important;
+}
+
+.login-page .login-box-msg {
+    color: #94a3b8 !important;
+    font-size: 15px !important;
+    margin-bottom: 20px !important;
+    padding: 0 !important;
+}
+
+.login-page .form-control {
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    color: #ffffff !important;
+    height: 44px !important;
+    border-radius: var(--radius-md) !important;
+    padding: 10px 16px !important;
+    font-size: 14px !important;
+    transition: all 0.25s ease !important;
+}
+
+.login-page .form-control::placeholder {
+    color: #64748b !important;
+}
+
+.login-page .form-control:focus {
+    border-color: var(--conventinho-primary) !important;
+    box-shadow: 0 0 0 3px rgba(138, 0, 0, 0.25) !important;
+    background: rgba(255, 255, 255, 0.08) !important;
+}
+
+.login-page .input-group-text {
+    background: rgba(255, 255, 255, 0.04) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-left: none !important;
+    color: #64748b !important;
+    border-top-right-radius: var(--radius-md) !important;
+    border-bottom-right-radius: var(--radius-md) !important;
+}
+
+.login-page .input-group-append {
+    margin-left: 0 !important;
+}
+
+.login-page a {
+    color: var(--conventinho-accent) !important;
+    transition: color 0.2s ease;
+}
+
+.login-page a:hover {
+    color: #ffffff !important;
+}
+
+.login-page .btn-primary {
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--conventinho-primary) !important;
+    border-color: var(--conventinho-primary) !important;
+    font-weight: 600;
+}
